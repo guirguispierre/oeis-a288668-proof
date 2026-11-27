@@ -1,0 +1,10 @@
+name = "oeis-a288668-lean"
+version = "0.1.0"
+defaultTargets = ["oeis-a288668-lean"]
+
+[[lean_lib]]
+name = "OeisA288668Lean"
+
+[[lean_exe]]
+name = "oeis-a288668-lean"
+root = "Main"
